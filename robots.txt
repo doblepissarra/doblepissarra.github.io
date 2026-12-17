@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doblepissarra.github.io/sitemap.xml
